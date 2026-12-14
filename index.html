@@ -185,11 +185,11 @@
     /**
      * ========================================================================
      * DATA STATIS TERINTEGRASI — TATA IBADAH NATAL FAKULTAS KEHUTANAN USU 2026
-     * Sumber Resmi: Tata Ibadah Natal 2026 Ver.4.pdf
+     * Sumber Resmi: Tata Ibadah Natal 2026 Ver.5.pdf
      * Data dipisahkan menjadi:
      * 1) EVENT_INFO            — Identitas acara, tema, dan sambutan pembuka
-     * 2) VOTUM_INTROITUS_DATA  — Dialog lengkap Pemimpin dan Jemaat Ver.4
-     * 3) SONGS_DATA            — Seluruh lirik lengkap 12 lagu pujian Ver.4
+     * 2) VOTUM_INTROITUS_DATA  — Dialog lengkap Pemimpin dan Jemaat Ver.5
+     * 3) SONGS_DATA            — Seluruh lirik lengkap 12 lagu pujian Ver.5
      * 4) WORSHIP_DATA          — Susunan acara Bagian A, B, dan C
      * ========================================================================
      */
@@ -608,7 +608,7 @@
             language: 'Bahasa Nias',
             lines: [
               "Ta'andrö saohagölö khö Zokhö,",
-              'Same tanö sa. tabö sinanö.',
+              'Same tanö sa . tabö sinanö.',
               'Daso, he hili, he bawa danö,',
               'Asi sebolo, sawakhö dödö.'
             ]
@@ -629,7 +629,7 @@
             language: 'Bahasa Batak Toba',
             lines: [
               'Tarsunggul hamu par-Huria I',
-              'Sai tatap sude. tinompa-Na i',
+              'Sai tatap sude . tinompa-Na i',
               'Bumi na lambok, dolok na timbo',
               'Adong ma laut, adong ma sunge'
             ]
@@ -752,8 +752,7 @@
               'Sebab Natal Tak Akan Berarti',
               'Tanpa KasihMu, Lahir Di Hatiku',
               'Hanya BersamaMu, Yesus Kurasakan',
-              'Selalu...',
-              'Indahnya Natal Di Hatiku'
+              'Selalu, Indahnya Natal Di Hatiku'
             ]
           },
           {
@@ -838,7 +837,7 @@
               speakers: [
                 { code: 'a)', role: 'Ketua Panitia Natal', name: 'Celvin' },
                 { code: 'b)', role: 'Perwakilan KMK Kehutanan', name: null },
-                { code: 'c)', role: 'Perwakilan BEM Sylva', name: null },
+                { code: 'c)', role: 'Perwakilan Himas', name: null },
                 { code: 'd)', role: 'Perwakilan Alumni', name: null },
                 { code: 'e)', role: 'Perwakilan Ikahut (Ikatan Alumni Kehutanan)', name: null },
                 { code: 'f)', role: 'Perwakilan Orang Tua', name: 'Orang Tua Celvin' },
@@ -927,14 +926,14 @@
               title: 'Persembahan Puji-pujian melalui koor',
               category: 'choir',
               choirs: [
-                { label: 'Persembahan pujian (Koor I)', group: 'Stambuk 2026' },
-                { label: 'Persembahan pujian (Koor II)', group: 'Stambuk 2025' }
+                { label: 'Persembahan pujian (Koor I)', group: 'Stambuk 2025' },
+                { label: 'Persembahan pujian (Koor II)', group: 'Stambuk 2026' }
               ]
             },
             {
-              id: 'b-11',
+              id: 'b-13',
               number: '11',
-              title: 'Liturgi II – Ketika Kasih Mengubah Hati',
+              title: 'Liturgi Alumni – Terang Telah Datang, Kasih Telah Lahir',
               category: 'liturgy-moment'
             },
             {
@@ -945,9 +944,9 @@
               song: SONGS_DATA.haiSiarkanDiGunung
             },
             {
-              id: 'b-13',
+              id: 'b-11',
               number: '13',
-              title: 'Liturgi alumni',
+              title: 'Liturgi II – Ketika Kasih Mengubah Hati',
               category: 'liturgy-moment'
             },
             {
@@ -971,18 +970,18 @@
               song: SONGS_DATA.firmanMuPelita
             },
             {
-              id: 'b-17',
+              id: 'b-18',
               number: '17',
+              title: 'Liturgi Stambuk 2023 – Menjadi Terang di Tengah Kegelapan',
+              category: 'liturgy-moment'
+            },
+            {
+              id: 'b-17',
+              number: '18',
               title: 'Persembahan syukur (kolekte): "Betapa Kita Tidak Bersyukur – KJ. 337"',
               category: 'song-multilang',
               note: 'Dinyanyikan dalam 5 bahasa: Bahasa Indonesia, Bahasa Nias, Bahasa Batak Toba, Bahasa Batak Simalungun, dan Bahasa Batak Pak-Pak.',
               song: SONGS_DATA.betapaKitaTidakBersyukur
-            },
-            {
-              id: 'b-18',
-              number: '18',
-              title: 'Liturgi stambuk 2023',
-              category: 'liturgy-moment'
             },
             {
               id: 'b-19',
@@ -996,7 +995,7 @@
               title: 'Persembahan Puji-pujian melalui koor',
               category: 'choir',
               choirs: [
-                { label: 'Persembahan pujian (Koor IV)', group: 'Stambuk 2024' }
+                { label: 'Persembahan pujian (Koor III)', group: 'Stambuk 2024' }
               ]
             },
             {
@@ -1881,7 +1880,7 @@
     /**
      * ========================================================================
      * COLLAPSIBLE SONGBOOK CARD COMPONENT
-     * Menampilkan seluruh lirik pujian secara langsung dari data statis Ver.4.
+     * Menampilkan seluruh lirik pujian secara langsung dari data statis Ver.5.
      * Accordion hanya digunakan untuk membuka/menutup tampilan lirik.
      * ========================================================================
      */
@@ -2678,7 +2677,7 @@
                     <span className="truncate">
                       <span className="xs:hidden">NATAL 2026</span>
                       <span className="hidden xs:inline sm:hidden">WORSHIP BOOK 2026</span>
-                      <span className="hidden sm:inline">DIGITAL CHRISTMAS WORSHIP BOOK • VER. 4</span>
+                      <span className="hidden sm:inline">DIGITAL CHRISTMAS WORSHIP BOOK • VER. 5</span>
                     </span>
                   </div>
 
@@ -3138,8 +3137,8 @@
                 <div>
                   <p className="text-[11px] sm:text-xs font-bold uppercase tracking-[0.2em] text-[#D4AF65]">
                     {activeTab === 'songbook'
-                      ? 'Buku Pujian Digital • Ver. 4'
-                      : 'Susunan Acara & Liturgi Resmi • Ver. 4'}
+                      ? 'Buku Pujian Digital • Ver. 5'
+                      : 'Susunan Acara & Liturgi Resmi • Ver. 5'}
                   </p>
                   <p
                     className={`text-xs sm:text-sm mt-0.5 ${
@@ -3183,7 +3182,7 @@
                     </h2>
                     <p className="text-xs sm:text-base text-[#F5EBDD]/85 mt-2 max-w-2xl leading-relaxed">
                       Urutan lengkap lirik pujian jemaat dari Pra Ibadah hingga Nyanyian Penutup
-                      sesuai Tata Ibadah Natal Fakultas Kehutanan USU 2026 (Ver. 4).
+                      sesuai Tata Ibadah Natal Fakultas Kehutanan USU 2026 (Ver. 5).
                     </p>
                   </div>
 
@@ -3668,7 +3667,7 @@
                 </p>
 
                 <p className="text-[11px] text-[#A9D8E8]/65 mt-5">
-                  Digital Christmas Worship Book (Ver. 4) • Rabu, 16 Desember 2026
+                  Digital Christmas Worship Book • Rabu, 16 Desember 2026
                 </p>
                 <p className="text-[11px] text-[#A9D8E8]/65 mt-1">Created by: Wilson Lase</p>
               </div>
